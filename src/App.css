@@ -1,0 +1,63 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  width: 100%;
+  padding: 20px;
+  text-align: center;
+}
+
+body {
+  padding-top: 80px; /* Make room for the fixed header if needed */
+}
+
+.header {
+  position: fixed; /* Make it stay on top */
+  top: 0;
+  width: 100%;
+  background-color: white;
+  padding: 20px 0;
+  z-index: 1000; /* Make sure it's on top of everything else */
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.searchBar {
+  width: 80%;
+  max-width: 600px;
+  padding: 12px;
+  font-size: 16px;
+  border: 1px solid black;
+  border-radius: 4px;
+  margin: 0 auto;
+  display: block;
+}
+
+
+.countriesGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.countryCard {
+  width: 160px;
+  height: 160px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+}
+
+.countryCard img {
+  width: 80px;
+  height: auto;
+  margin-bottom: 10px;
+}
