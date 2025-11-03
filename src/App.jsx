@@ -18,26 +18,29 @@ function App() {
 
   return (
     <div className="container">
-  <header className="header">
-    <input
-      type="text"
-      placeholder="Search for countries..."
-      className="searchBar"
-      value={searchTerm}
-      onChange={(e) => setSearchTerm(e.target.value)}
-    />
-  </header>
+      <header className="header">
+        <input
+          type="text"
+          placeholder="Search for countries..."
+          className="searchBar"
+          value={searchTerm}
+          onChange={(e) => setSearchTerm(e.target.value)}
+        />
+      </header>
 
-  <main className="countriesGrid">
-    {filteredCountries.map((country, index) => (
-      <div key={index} className="countryCard">
-        <img src={country.flag} alt={country.name} />
-        <p>{country.name}</p>
-      </div>
-    ))}
-  </main>
-</div>
-
+      <main className="countriesGrid">
+        {filteredCountries.length > 0 ? (
+          filteredCountries.map((country, index) => (
+            <div key={index} className="countryCard">
+              <img src={country.flag} alt={country.name} />
+              <h2>{country.name}</h2>
+            </div>
+          ))
+        ) : (
+          <p className="noResults">No results found</p>
+        )}
+      </main>
+    </div>
   );
 }
 
